@@ -1,0 +1,3 @@
+module.exports=[51569,a=>{"use strict";var b=a.i(87924),c=a.i(90816);a.s(["f",0,function({status:a}){let d=c.default[a.toLowerCase()];return(0,b.jsx)("span",{className:`${c.default.badge} ${d}`,children:a})}])},90816,a=>{a.v({approved:"_3Ns8vG_approved",archived:"_3Ns8vG_archived",badge:"_3Ns8vG_badge",pending:"_3Ns8vG_pending",rejected:"_3Ns8vG_rejected"})}];
+
+//# sourceMappingURL=src_components_1phzlwmk8iryj._.js.map

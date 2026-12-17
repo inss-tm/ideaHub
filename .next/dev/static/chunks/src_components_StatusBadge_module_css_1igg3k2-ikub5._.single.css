@@ -1,0 +1,37 @@
+/* [project]/src/components/StatusBadge.module.css [app-client] (css) */
+.StatusBadge-module__3Ns8vG__badge {
+  border-radius: var(--radius-full);
+  border: 1px solid #0000;
+  align-items: center;
+  padding: 2px 9px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  display: inline-flex;
+}
+
+.StatusBadge-module__3Ns8vG__pending {
+  background-color: var(--status-pending-bg);
+  color: var(--status-pending-ink);
+  border-color: var(--status-pending-border);
+}
+
+.StatusBadge-module__3Ns8vG__approved {
+  background-color: var(--status-approved-bg);
+  color: var(--status-approved-ink);
+  border-color: var(--status-approved-border);
+}
+
+.StatusBadge-module__3Ns8vG__rejected {
+  background-color: var(--status-rejected-bg);
+  color: var(--status-rejected-ink);
+  border-color: var(--status-rejected-border);
+}
+
+.StatusBadge-module__3Ns8vG__archived {
+  background-color: var(--status-archived-bg);
+  color: var(--status-archived-ink);
+  border-color: var(--status-archived-border);
+}
+
+/*# sourceMappingURL=src_components_StatusBadge_module_css_1igg3k2-ikub5._.single.css.map*/

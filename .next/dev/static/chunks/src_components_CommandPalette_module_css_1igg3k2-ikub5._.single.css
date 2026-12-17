@@ -1,0 +1,116 @@
+/* [project]/src/components/CommandPalette.module.css [app-client] (css) */
+.CommandPalette-module__0KULLW__backdrop {
+  z-index: 90;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  background-color: #00000073;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 12vh 16px 24px;
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
+
+.CommandPalette-module__0KULLW__dialog {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 560px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px #00000038;
+}
+
+.CommandPalette-module__0KULLW__inputRow {
+  border-bottom: 1px solid var(--border-hairline);
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  display: flex;
+}
+
+.CommandPalette-module__0KULLW__input {
+  color: var(--ink-primary);
+  background: none;
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 15px;
+}
+
+.CommandPalette-module__0KULLW__kbd {
+  font-family: var(--font-mono);
+  border: 1px solid var(--border-hairline);
+  color: var(--ink-muted);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 11px;
+}
+
+.CommandPalette-module__0KULLW__empty {
+  text-align: center;
+  color: var(--ink-muted);
+  padding: 24px 16px;
+  font-size: 13px;
+}
+
+.CommandPalette-module__0KULLW__list {
+  flex-direction: column;
+  gap: 2px;
+  max-height: 360px;
+  padding: 6px;
+  display: flex;
+  overflow-y: auto;
+}
+
+.CommandPalette-module__0KULLW__item {
+  text-align: left;
+  border-radius: var(--radius-sm);
+  background: none;
+  border: none;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  display: flex;
+}
+
+.CommandPalette-module__0KULLW__itemActive {
+  background-color: var(--bg-subtle);
+}
+
+.CommandPalette-module__0KULLW__itemLeft {
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  display: flex;
+}
+
+.CommandPalette-module__0KULLW__groupTag {
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+  padding: 1px 7px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.CommandPalette-module__0KULLW__itemLabel {
+  color: var(--ink-primary);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 500;
+  overflow: hidden;
+}
+
+.CommandPalette-module__0KULLW__itemHint {
+  color: var(--ink-muted);
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+/*# sourceMappingURL=src_components_CommandPalette_module_css_1igg3k2-ikub5._.single.css.map*/

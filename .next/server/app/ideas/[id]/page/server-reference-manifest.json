@@ -1,0 +1,118 @@
+{
+  "node": {
+    "40d199cd7310768c183061d0c240bbc99c61dab367": {
+      "workers": {
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false
+        }
+      },
+      "exportedName": "revalidateIdeaDetail",
+      "filename": "src/app/actions.ts"
+    },
+    "00123c06b8b9914a521e093c43b7ebf216f840bc57": {
+      "workers": {
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false
+        }
+      },
+      "exportedName": "revalidateIdeasCache",
+      "filename": "src/app/actions.ts"
+    },
+    "80193998afbc383a3638a57b3140cc1d622f6bc165": {
+      "workers": {
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_1",
+      "filename": "src/lib/server-api.ts",
+      "durability": {
+        "96e7955556ffdbda9c797bc6940d4d11": {
+          "codeHash": "741073b64a635c4259247108fd36a02f",
+          "runtimeEnvVarsRead": [
+            "INTERNAL_API_URL",
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    },
+    "c07cf11b207abd1becfc369841ad0dc625811c6e1c": {
+      "workers": {
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_2",
+      "filename": "src/lib/server-api.ts",
+      "durability": {
+        "96e7955556ffdbda9c797bc6940d4d11": {
+          "codeHash": "741073b64a635c4259247108fd36a02f",
+          "runtimeEnvVarsRead": [
+            "INTERNAL_API_URL",
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    },
+    "c09f260e7d35ac5dbbfe1883dbdd4c15cb2345bc6d": {
+      "workers": {
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "src/lib/server-api.ts",
+      "durability": {
+        "96e7955556ffdbda9c797bc6940d4d11": {
+          "codeHash": "741073b64a635c4259247108fd36a02f",
+          "runtimeEnvVarsRead": [
+            "INTERNAL_API_URL",
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    }
+  },
+  "edge": {}
+}

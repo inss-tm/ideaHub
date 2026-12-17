@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/explore/loading.tsx"],"sourcesContent":["import { FeedSkeleton } from \"@/components/Skeleton\";\n\nexport default function ExploreLoading() {\n  return <FeedSkeleton count={6} />;\n}\n"],"names":["ExploreLoading","count"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,uBAEe,SAASA,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAY,CAAA,CAACC,MAAO,GAC9B"}},
+    {"offset": {"line": 0, "column": 129}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 136}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 164}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

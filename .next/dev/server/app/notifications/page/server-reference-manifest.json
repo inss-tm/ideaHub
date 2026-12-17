@@ -1,0 +1,25 @@
+{
+  "node": {
+    "007f8c40b576226c6d8368f1c5467578deb0090937": {
+      "workers": {
+        "app/notifications/page": {
+          "moduleId": "[project]/.next-internal/server/app/notifications/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "revalidateIdeasCache",
+      "filename": "src/app/actions.ts"
+    },
+    "40126c3f98b4fa2b57ffcf584bfb9c6ca8ae2bc0bd": {
+      "workers": {
+        "app/notifications/page": {
+          "moduleId": "[project]/.next-internal/server/app/notifications/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "revalidateIdeaDetail",
+      "filename": "src/app/actions.ts"
+    }
+  },
+  "edge": {}
+}

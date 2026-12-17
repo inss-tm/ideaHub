@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/components/StatusBadge.module.css"],"sourcesContent":[".badge {\n  display: inline-flex;\n  align-items: center;\n  padding: 2px 9px;\n  border-radius: var(--radius-full);\n  font-size: 12px;\n  font-weight: 500;\n  border: 1px solid transparent;\n  line-height: 1.5;\n}\n\n.pending {\n  background-color: var(--status-pending-bg);\n  color: var(--status-pending-ink);\n  border-color: var(--status-pending-border);\n}\n\n.approved {\n  background-color: var(--status-approved-bg);\n  color: var(--status-approved-ink);\n  border-color: var(--status-approved-border);\n}\n\n.rejected {\n  background-color: var(--status-rejected-bg);\n  color: var(--status-rejected-ink);\n  border-color: var(--status-rejected-border);\n}\n\n.archived {\n  background-color: var(--status-archived-bg);\n  color: var(--status-archived-ink);\n  border-color: var(--status-archived-border);\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;;;AAWA;;;;;;AAMA;;;;;;AAMA;;;;;;AAMA"}}]
+}

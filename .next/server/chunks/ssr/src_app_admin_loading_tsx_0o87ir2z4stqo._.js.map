@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/admin/loading.tsx"],"sourcesContent":["import { DashboardSkeleton } from \"@/components/Skeleton\";\n\nexport default function AdminLoading() {\n  return <DashboardSkeleton />;\n}\n"],"names":["AdminLoading"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,uBAEe,SAASA,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAiB,CAAA,CAAA,EAC3B"}},
+    {"offset": {"line": 0, "column": 122}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 129}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 157}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

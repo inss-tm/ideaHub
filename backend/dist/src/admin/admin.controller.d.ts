@@ -1,0 +1,93 @@
+import { SafeUser } from '../common/decorators/current-user.decorator';
+import { AdminService } from './admin.service';
+import { RejectIdeaDto } from './dto/reject-idea.dto';
+export declare class AdminController {
+    private readonly adminService;
+    constructor(adminService: AdminService);
+    getStats(): Promise<Record<string, number> | {
+        pending: number;
+        approved: number;
+        rejected: number;
+        archived: number;
+        pinned: number;
+        comments: number;
+    }>;
+    listIdeas(status?: string): Promise<unknown[]>;
+    listComments(): Promise<unknown[]>;
+    listAuditLogs(): Promise<unknown[]>;
+    approve(id: string, admin: SafeUser): Promise<{
+        id: string;
+        createdAt: Date;
+        updatedAt: Date;
+        title: string;
+        description: string;
+        category: import(".prisma/client").$Enums.IdeaCategory;
+        tags: string[];
+        attachments: import("@prisma/client/runtime/library").JsonValue;
+        status: import(".prisma/client").$Enums.IdeaStatus;
+        isPinned: boolean;
+        rejectionReason: string | null;
+        authorId: string;
+        publishedAt: Date | null;
+    }>;
+    reject(id: string, dto: RejectIdeaDto, admin: SafeUser): Promise<{
+        id: string;
+        createdAt: Date;
+        updatedAt: Date;
+        title: string;
+        description: string;
+        category: import(".prisma/client").$Enums.IdeaCategory;
+        tags: string[];
+        attachments: import("@prisma/client/runtime/library").JsonValue;
+        status: import(".prisma/client").$Enums.IdeaStatus;
+        isPinned: boolean;
+        rejectionReason: string | null;
+        authorId: string;
+        publishedAt: Date | null;
+    }>;
+    togglePin(id: string, admin: SafeUser): Promise<{
+        id: string;
+        createdAt: Date;
+        updatedAt: Date;
+        title: string;
+        description: string;
+        category: import(".prisma/client").$Enums.IdeaCategory;
+        tags: string[];
+        attachments: import("@prisma/client/runtime/library").JsonValue;
+        status: import(".prisma/client").$Enums.IdeaStatus;
+        isPinned: boolean;
+        rejectionReason: string | null;
+        authorId: string;
+        publishedAt: Date | null;
+    }>;
+    unpublish(id: string, admin: SafeUser): Promise<{
+        id: string;
+        createdAt: Date;
+        updatedAt: Date;
+        title: string;
+        description: string;
+        category: import(".prisma/client").$Enums.IdeaCategory;
+        tags: string[];
+        attachments: import("@prisma/client/runtime/library").JsonValue;
+        status: import(".prisma/client").$Enums.IdeaStatus;
+        isPinned: boolean;
+        rejectionReason: string | null;
+        authorId: string;
+        publishedAt: Date | null;
+    }>;
+    republish(id: string, admin: SafeUser): Promise<{
+        id: string;
+        createdAt: Date;
+        updatedAt: Date;
+        title: string;
+        description: string;
+        category: import(".prisma/client").$Enums.IdeaCategory;
+        tags: string[];
+        attachments: import("@prisma/client/runtime/library").JsonValue;
+        status: import(".prisma/client").$Enums.IdeaStatus;
+        isPinned: boolean;
+        rejectionReason: string | null;
+        authorId: string;
+        publishedAt: Date | null;
+    }>;
+}

@@ -1,0 +1,45 @@
+{
+  "node": {
+    "007f8c40b576226c6d8368f1c5467578deb0090937": {
+      "workers": {
+        "app/my-ideas/page": {
+          "moduleId": "[project]/.next-internal/server/app/my-ideas/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/lib/server-api.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "revalidateIdeasCache",
+      "filename": "src/app/actions.ts"
+    },
+    "40126c3f98b4fa2b57ffcf584bfb9c6ca8ae2bc0bd": {
+      "workers": {
+        "app/my-ideas/page": {
+          "moduleId": "[project]/.next-internal/server/app/my-ideas/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/lib/server-api.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "revalidateIdeaDetail",
+      "filename": "src/app/actions.ts"
+    },
+    "8018a5df7713b642662dd80acc2ee77d8856f250a3": {
+      "workers": {
+        "app/my-ideas/page": {
+          "moduleId": "[project]/.next-internal/server/app/my-ideas/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/lib/server-api.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_1",
+      "filename": "src/lib/server-api.ts"
+    },
+    "c0469f182239e71820d3fd95bc2a57d5a827de609d": {
+      "workers": {
+        "app/my-ideas/page": {
+          "moduleId": "[project]/.next-internal/server/app/my-ideas/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/lib/server-api.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "src/lib/server-api.ts"
+    }
+  },
+  "edge": {}
+}

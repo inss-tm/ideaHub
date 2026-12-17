@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Snow/Documents/cscc/.next-internal/server/app/workspace/page/actions.mjs%20(server%20actions%20loader)"],"sourcesContent":["export {revalidateIdeasCache as '007f8c40b576226c6d8368f1c5467578deb0090937'} from 'ACTIONS_MODULE0'\nexport {revalidateIdeaDetail as '40126c3f98b4fa2b57ffcf584bfb9c6ca8ae2bc0bd'} from 'ACTIONS_MODULE0'\n"],"names":[],"mappings":";AAAA"}},
+    {"offset": {"line": 21, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Snow/Documents/cscc/src/app/actions.ts"],"sourcesContent":["\"use server\";\n\nimport { revalidatePath, revalidateTag } from \"next/cache\";\n\nexport async function revalidateIdeasCache() {\n  revalidateTag(\"ideas\", \"max\");\n  revalidatePath(\"/explore\");\n  revalidatePath(\"/\");\n}\n\nexport async function revalidateIdeaDetail(id: string) {\n  revalidateTag(\"ideas\", \"max\");\n  revalidatePath(`/ideas/${id}`);\n  revalidatePath(\"/explore\");\n}\n"],"names":["revalidateIdeasCache","revalidateIdeaDetail","id"],"mappings":";;;;;;;AAEA;;;;AAEO,eAAeA;IACpB,IAAA,8IAAa,EAAC,SAAS;IACvB,IAAA,+IAAc,EAAC;IACf,IAAA,+IAAc,EAAC;AACjB;AAEO,eAAeC,qBAAqBC,EAAU;IACnD,IAAA,8IAAa,EAAC,SAAS;IACvB,IAAA,+IAAc,EAAC,CAAC,OAAO,EAAEA,IAAI;IAC7B,IAAA,+IAAc,EAAC;AACjB;;;IAVsBF;IAMAC;;AANAD,IAAAA,yOAAoB,EAApBA;AAMAC,IAAAA,yOAAoB,EAApBA"}}]
+}

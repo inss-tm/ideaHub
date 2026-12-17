@@ -1,0 +1,282 @@
+{
+  "node": {
+    "40d199cd7310768c183061d0c240bbc99c61dab367": {
+      "workers": {
+        "app/_not-found/page": {
+          "moduleId": 38789,
+          "async": false
+        },
+        "app/admin/page": {
+          "moduleId": 48969,
+          "async": false
+        },
+        "app/explore/page": {
+          "moduleId": 52325,
+          "async": false
+        },
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false
+        },
+        "app/login/page": {
+          "moduleId": 4350,
+          "async": false
+        },
+        "app/my-ideas/page": {
+          "moduleId": 44685,
+          "async": false
+        },
+        "app/notifications/page": {
+          "moduleId": 33322,
+          "async": false
+        },
+        "app/page": {
+          "moduleId": 84462,
+          "async": false
+        },
+        "app/profile/page": {
+          "moduleId": 83660,
+          "async": false
+        },
+        "app/propose/page": {
+          "moduleId": 54933,
+          "async": false
+        },
+        "app/signup/page": {
+          "moduleId": 97015,
+          "async": false
+        },
+        "app/workspace/page": {
+          "moduleId": 1325,
+          "async": false
+        }
+      },
+      "filename": "src/app/actions.ts",
+      "exportedName": "revalidateIdeaDetail"
+    },
+    "00123c06b8b9914a521e093c43b7ebf216f840bc57": {
+      "workers": {
+        "app/_not-found/page": {
+          "moduleId": 38789,
+          "async": false
+        },
+        "app/admin/page": {
+          "moduleId": 48969,
+          "async": false
+        },
+        "app/explore/page": {
+          "moduleId": 52325,
+          "async": false
+        },
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false
+        },
+        "app/login/page": {
+          "moduleId": 4350,
+          "async": false
+        },
+        "app/my-ideas/page": {
+          "moduleId": 44685,
+          "async": false
+        },
+        "app/notifications/page": {
+          "moduleId": 33322,
+          "async": false
+        },
+        "app/page": {
+          "moduleId": 84462,
+          "async": false
+        },
+        "app/profile/page": {
+          "moduleId": 83660,
+          "async": false
+        },
+        "app/propose/page": {
+          "moduleId": 54933,
+          "async": false
+        },
+        "app/signup/page": {
+          "moduleId": 97015,
+          "async": false
+        },
+        "app/workspace/page": {
+          "moduleId": 1325,
+          "async": false
+        }
+      },
+      "filename": "src/app/actions.ts",
+      "exportedName": "revalidateIdeasCache"
+    },
+    "80193998afbc383a3638a57b3140cc1d622f6bc165": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": 48969,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/explore/page": {
+          "moduleId": 52325,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/my-ideas/page": {
+          "moduleId": 44685,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/page": {
+          "moduleId": 84462,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/profile/page": {
+          "moduleId": 83660,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        }
+      },
+      "filename": "src/lib/server-api.ts",
+      "exportedName": "$$RSC_SERVER_CACHE_1",
+      "durability": {
+        "96e7955556ffdbda9c797bc6940d4d11": {
+          "codeHash": "741073b64a635c4259247108fd36a02f",
+          "runtimeEnvVarsRead": [
+            "INTERNAL_API_URL",
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    },
+    "c07cf11b207abd1becfc369841ad0dc625811c6e1c": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": 48969,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/explore/page": {
+          "moduleId": 52325,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/my-ideas/page": {
+          "moduleId": 44685,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/page": {
+          "moduleId": 84462,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/profile/page": {
+          "moduleId": 83660,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        }
+      },
+      "filename": "src/lib/server-api.ts",
+      "exportedName": "$$RSC_SERVER_CACHE_2",
+      "durability": {
+        "96e7955556ffdbda9c797bc6940d4d11": {
+          "codeHash": "741073b64a635c4259247108fd36a02f",
+          "runtimeEnvVarsRead": [
+            "INTERNAL_API_URL",
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    },
+    "c09f260e7d35ac5dbbfe1883dbdd4c15cb2345bc6d": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": 48969,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/explore/page": {
+          "moduleId": 52325,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/ideas/[id]/page": {
+          "moduleId": 85664,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/my-ideas/page": {
+          "moduleId": 44685,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/page": {
+          "moduleId": 84462,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        },
+        "app/profile/page": {
+          "moduleId": 83660,
+          "async": false,
+          "durability": "96e7955556ffdbda9c797bc6940d4d11"
+        }
+      },
+      "filename": "src/lib/server-api.ts",
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "durability": {
+        "96e7955556ffdbda9c797bc6940d4d11": {
+          "codeHash": "741073b64a635c4259247108fd36a02f",
+          "runtimeEnvVarsRead": [
+            "INTERNAL_API_URL",
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "+jRCRgNUyqdokl2vAIgLZT3AitTzl4cQavp2Q1cFq98="
+}
