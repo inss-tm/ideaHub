@@ -1,0 +1,70 @@
+/* [project]/src/components/Footer.module.css [app-client] (css) */
+.Footer-module__S6Hkya__footer {
+  border-top: 1px solid var(--border-hairline);
+  background-color: var(--bg-page);
+}
+
+.Footer-module__S6Hkya__inner {
+  max-width: var(--max-width);
+  color: var(--ink-muted);
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  font-size: 13px;
+  display: flex;
+}
+
+.Footer-module__S6Hkya__left {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+}
+
+.Footer-module__S6Hkya__name {
+  color: var(--ink-secondary);
+  font-weight: 600;
+}
+
+.Footer-module__S6Hkya__right {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  display: flex;
+}
+
+.Footer-module__S6Hkya__link {
+  color: var(--ink-secondary);
+  transition: color var(--transition-fast);
+}
+
+.Footer-module__S6Hkya__link:hover {
+  color: var(--ink-primary);
+}
+
+.Footer-module__S6Hkya__resetBtn {
+  color: var(--ink-muted);
+  text-underline-offset: 3px;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.Footer-module__S6Hkya__resetBtn:hover {
+  color: var(--ink-primary);
+}
+
+@media (max-width: 640px) {
+  .Footer-module__S6Hkya__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 16px;
+  }
+}
+
+/*# sourceMappingURL=src_components_Footer_module_css_1igg3k2-ikub5._.single.css.map*/

@@ -1,0 +1,43 @@
+/* [project]/src/components/Avatar.module.css [app-client] (css) */
+.Avatar-module__N4qS4W__avatar {
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: 1px solid var(--border-hairline);
+  flex-shrink: 0;
+  display: block;
+}
+
+.Avatar-module__N4qS4W__fallback {
+  border-radius: var(--radius-full);
+  background-color: var(--bg-subtle);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border-hairline);
+  letter-spacing: .02em;
+  -webkit-user-select: none;
+  user-select: none;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  display: inline-flex;
+}
+
+.Avatar-module__N4qS4W__sm {
+  width: 24px;
+  height: 24px;
+  font-size: 10px;
+}
+
+.Avatar-module__N4qS4W__md {
+  width: 34px;
+  height: 34px;
+  font-size: 12px;
+}
+
+.Avatar-module__N4qS4W__lg {
+  width: 64px;
+  height: 64px;
+  font-size: 20px;
+}
+
+/*# sourceMappingURL=src_components_Avatar_module_css_1igg3k2-ikub5._.single.css.map*/

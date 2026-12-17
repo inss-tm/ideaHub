@@ -1,0 +1,357 @@
+.page {
+  max-width: var(--measure);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.loading {
+  max-width: var(--measure);
+  margin: 40px auto;
+  color: var(--ink-muted);
+  font-size: 14px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+}
+
+.backLink {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: color var(--transition-fast);
+}
+
+.backLink:hover {
+  color: var(--ink-primary);
+}
+
+.statusNotice {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.statusNoticeTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rejectionNote {
+  color: var(--status-rejected-ink);
+  background-color: var(--status-rejected-bg);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+}
+
+.article {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.articleHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pinnedTag {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-primary);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-strong);
+  padding: 1px 8px;
+  border-radius: var(--radius-full);
+}
+
+.categoryTag {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  padding: 2px 9px;
+  border-radius: var(--radius-full);
+}
+
+.date {
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.title {
+  font-size: 26px;
+  line-height: 1.25;
+}
+
+.authorBar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.authorInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.authorNameRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.authorName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.authorHandle {
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.authorBio {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.voteBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-page);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-primary);
+  transition: all var(--transition-fast);
+}
+
+.voteBtn:hover {
+  border-color: var(--ink-primary);
+}
+
+.voteBtnActive {
+  background-color: var(--ink-primary);
+  border-color: var(--ink-primary);
+  color: #ffffff;
+}
+
+.voteCount {
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.authPrompt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+
+.authPromptActions {
+  display: flex;
+  gap: 8px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.paragraph {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink-primary);
+}
+
+.discussion {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.discussionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.discussionTitle {
+  font-size: 18px;
+}
+
+.commentCount {
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.commentForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+.commentFormActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.visitorBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  font-size: 14px;
+  color: var(--ink-secondary);
+  flex-wrap: wrap;
+}
+
+.visitorActions {
+  display: flex;
+  gap: 8px;
+}
+
+.noComments {
+  font-size: 14px;
+  color: var(--ink-muted);
+  padding: 12px 0;
+}
+
+.commentList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.commentItem {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.commentMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.commentAuthor {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.commentAuthorName {
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.commentAuthorHandle {
+  color: var(--ink-muted);
+}
+
+.ownerBadge {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  padding: 1px 7px;
+  border-radius: var(--radius-full);
+}
+
+.commentDate {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  padding: 2px 6px;
+  font-size: 12px;
+  color: var(--ink-muted);
+  border-radius: var(--radius-sm);
+}
+
+.removeBtn:hover {
+  color: var(--status-rejected-ink);
+  background-color: var(--status-rejected-bg);
+}
+
+.commentContent {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-primary);
+}
+
+@media (max-width: 640px) {
+  .article {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+}

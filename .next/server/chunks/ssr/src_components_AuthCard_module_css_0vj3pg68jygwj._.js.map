@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 22}, "map": {"version":3,"sources":["turbopack:///[project]/src/components/AuthCard.module.css [app-ssr] (css module)"],"sourcesContent":["__turbopack_context__.v({\n  \"demoGrid\": \"Vc6V-G_demoGrid\",\n  \"divider\": \"Vc6V-G_divider\",\n  \"footerLink\": \"Vc6V-G_footerLink\",\n  \"footerText\": \"Vc6V-G_footerText\",\n  \"form\": \"Vc6V-G_form\",\n  \"header\": \"Vc6V-G_header\",\n  \"submitBtn\": \"Vc6V-G_submitBtn\",\n  \"subtitle\": \"Vc6V-G_subtitle\",\n  \"title\": \"Vc6V-G_title\",\n  \"wrapper\": \"Vc6V-G_wrapper\",\n});\n"],"names":[],"mappings":"IAAA,EAAA,CAAA,CAAA,CACA,SAAA,kBACA,QAAA,iBACA,WAAA,oBACA,WAAA,oBACA,KAAA,cACA,OAAA,gBACA,UAAA,mBACA,SAAA,kBACA,MAAA,eACA,QAAA,gBACA"}},
+    {"offset": {"line": 0, "column": 291}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

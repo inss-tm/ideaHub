@@ -1,0 +1,25 @@
+{
+  "node": {
+    "40d199cd7310768c183061d0c240bbc99c61dab367": {
+      "workers": {
+        "app/notifications/page": {
+          "moduleId": 33322,
+          "async": false
+        }
+      },
+      "exportedName": "revalidateIdeaDetail",
+      "filename": "src/app/actions.ts"
+    },
+    "00123c06b8b9914a521e093c43b7ebf216f840bc57": {
+      "workers": {
+        "app/notifications/page": {
+          "moduleId": 33322,
+          "async": false
+        }
+      },
+      "exportedName": "revalidateIdeasCache",
+      "filename": "src/app/actions.ts"
+    }
+  },
+  "edge": {}
+}

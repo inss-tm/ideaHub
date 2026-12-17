@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/components/AuthRequired.module.css"],"sourcesContent":[".box {\n  max-width: 460px;\n  margin: 48px auto;\n  padding: 32px 24px;\n  background-color: var(--bg-surface);\n  border: 1px solid var(--border-hairline);\n  border-radius: var(--radius-lg);\n  text-align: center;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 12px;\n}\n\n.title {\n  font-size: 20px;\n}\n\n.description {\n  font-size: 14px;\n  color: var(--ink-secondary);\n  margin-bottom: 8px;\n}\n\n.actions {\n  display: flex;\n  gap: 10px;\n  flex-wrap: wrap;\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;AAcA;;;;AAIA;;;;;;AAMA"}}]
+}

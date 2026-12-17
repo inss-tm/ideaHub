@@ -1,0 +1,85 @@
+/* [project]/src/components/AuthCard.module.css [app-client] (css) */
+.AuthCard-module__Vc6V-G__wrapper {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  flex-direction: column;
+  gap: 20px;
+  max-width: 420px;
+  margin: 28px auto;
+  padding: 28px;
+  display: flex;
+}
+
+.AuthCard-module__Vc6V-G__header {
+  flex-direction: column;
+  gap: 6px;
+  display: flex;
+}
+
+.AuthCard-module__Vc6V-G__title {
+  font-size: 22px;
+}
+
+.AuthCard-module__Vc6V-G__subtitle {
+  color: var(--ink-secondary);
+  font-size: 14px;
+}
+
+.AuthCard-module__Vc6V-G__form {
+  flex-direction: column;
+  gap: 14px;
+  display: flex;
+}
+
+.AuthCard-module__Vc6V-G__submitBtn {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.AuthCard-module__Vc6V-G__divider {
+  color: var(--ink-muted);
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  display: flex;
+}
+
+.AuthCard-module__Vc6V-G__divider:before, .AuthCard-module__Vc6V-G__divider:after {
+  content: "";
+  background-color: var(--border-hairline);
+  flex: 1;
+  height: 1px;
+}
+
+.AuthCard-module__Vc6V-G__demoGrid {
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  display: grid;
+}
+
+.AuthCard-module__Vc6V-G__footerText {
+  color: var(--ink-secondary);
+  text-align: center;
+  font-size: 13px;
+}
+
+.AuthCard-module__Vc6V-G__footerLink {
+  color: var(--ink-primary);
+  text-underline-offset: 3px;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .AuthCard-module__Vc6V-G__wrapper {
+    margin: 12px auto;
+    padding: 22px 18px;
+  }
+
+  .AuthCard-module__Vc6V-G__demoGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=src_components_AuthCard_module_197wuo_k5lr9o.css.map*/

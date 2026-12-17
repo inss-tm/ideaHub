@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/ideas/%5Bid%5D/loading.tsx"],"sourcesContent":["import { IdeaDetailSkeleton } from \"@/components/Skeleton\";\n\nexport default function IdeaDetailsLoading() {\n  return <IdeaDetailSkeleton />;\n}\n"],"names":["IdeaDetailsLoading"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,uBAEe,SAASA,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAkB,CAAA,CAAA,EAC5B"}},
+    {"offset": {"line": 0, "column": 122}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 129}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 157}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

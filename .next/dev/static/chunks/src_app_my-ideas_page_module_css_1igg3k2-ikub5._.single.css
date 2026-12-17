@@ -1,0 +1,203 @@
+/* [project]/src/app/my-ideas/page.module.css [app-client] (css) */
+.page-module__xn8KVG__page {
+  flex-direction: column;
+  gap: 20px;
+  display: flex;
+}
+
+.page-module__xn8KVG__loading {
+  color: var(--ink-muted);
+  font-size: 14px;
+}
+
+.page-module__xn8KVG__header {
+  border-bottom: 1px solid var(--border-hairline);
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  padding-bottom: 18px;
+  display: flex;
+}
+
+.page-module__xn8KVG__title {
+  font-size: 26px;
+}
+
+.page-module__xn8KVG__subtitle {
+  color: var(--ink-secondary);
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.page-module__xn8KVG__filters {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+}
+
+.page-module__xn8KVG__filterBtn {
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-surface);
+  color: var(--ink-secondary);
+  transition: all var(--transition-fast);
+  padding: 6px 13px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.page-module__xn8KVG__filterBtn:hover {
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+}
+
+.page-module__xn8KVG__filterBtnActive {
+  background-color: var(--ink-primary);
+  border-color: var(--ink-primary);
+  color: #fff;
+}
+
+.page-module__xn8KVG__empty {
+  text-align: center;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 44px 20px;
+  display: flex;
+}
+
+.page-module__xn8KVG__empty h2 {
+  font-size: 17px;
+}
+
+.page-module__xn8KVG__empty p {
+  color: var(--ink-secondary);
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.page-module__xn8KVG__list {
+  flex-direction: column;
+  gap: 12px;
+  display: flex;
+}
+
+.page-module__xn8KVG__item {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  display: flex;
+}
+
+.page-module__xn8KVG__itemTop {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+
+.page-module__xn8KVG__badges {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+}
+
+.page-module__xn8KVG__category {
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  border-radius: var(--radius-full);
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.page-module__xn8KVG__pinnedTag {
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--ink-primary);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-full);
+  padding: 1px 7px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.page-module__xn8KVG__counts {
+  font-family: var(--font-mono);
+  color: var(--ink-muted);
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  display: flex;
+}
+
+.page-module__xn8KVG__itemTitle {
+  font-size: 17px;
+}
+
+.page-module__xn8KVG__itemLink:hover {
+  color: var(--accent);
+}
+
+.page-module__xn8KVG__dates {
+  color: var(--ink-muted);
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  display: flex;
+}
+
+.page-module__xn8KVG__rejectionBox {
+  border-radius: var(--radius-sm);
+  background-color: var(--status-rejected-bg);
+  border: 1px solid var(--status-rejected-border);
+  color: var(--status-rejected-ink);
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.page-module__xn8KVG__itemActions {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  display: flex;
+}
+
+.page-module__xn8KVG__confirmRow {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+}
+
+.page-module__xn8KVG__confirmText {
+  color: var(--status-rejected-ink);
+  font-size: 13px;
+}
+
+.page-module__xn8KVG__editForm {
+  flex-direction: column;
+  gap: 14px;
+  display: flex;
+}
+
+.page-module__xn8KVG__editActions {
+  justify-content: flex-end;
+  gap: 8px;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_app_my-ideas_page_module_css_1igg3k2-ikub5._.single.css.map*/
